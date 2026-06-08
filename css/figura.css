@@ -1,0 +1,119 @@
+.figuras{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+    margin-top:20px;
+}
+
+.horizontal,
+.rectangulos,
+.vertical,
+.circulo{
+    border:2px solid black;
+    height:150px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* Figura 1 */
+.horizontal{
+    flex-direction:column;
+}
+
+.horizontal .rojo{
+    width:80px;
+    height:25px;
+    background:red;
+}
+
+.horizontal .amarillo{
+    width:80px;
+    height:25px;
+    background:yellow;
+}
+
+.horizontal .verde{
+    width:80px;
+    height:25px;
+    background:lime;
+}
+
+/* Figura 2 */
+.naranja{
+    width:100px;
+    height:70px;
+    background:orange;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.azul{
+    width:60px;
+    height:40px;
+    background:dodgerblue;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.amarillo2{
+    width:25px;
+    height:15px;
+    background:yellow;
+}
+
+/* Figura 3 */
+.vertical{
+    flex-direction:row;
+}
+
+.vertical .rojo{
+    width:30px;
+    height:90px;
+    background:red;
+}
+
+.vertical .amarillo{
+    width:30px;
+    height:90px;
+    background:yellow;
+}
+
+.vertical .verde{
+    width:30px;
+    height:90px;
+    background:lime;
+}
+
+/* Figura 4 */
+.circulo{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.circulo{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    background:black;
+}
+
+.circulo2{
+    width:90px;
+    height:90px;
+    border-radius:50%;
+    background:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.circulo3{
+    width:40px;
+    height:40px;
+    border-radius:50%;
+    background:yellow;
+}

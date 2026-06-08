@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Pagina de Sebas</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+
+<div class="contenedor">
+
+    <header>
+        <h1>PÁGINA DE SEBAS</h1>
+    </header>
+
+    <div class="contenido">
+
+        <aside>
+
+            <h2>MENU</h2>
+
+            <a href="pag3.html">JAVASCRIPT</a>
+            <a href="pag4.html">CONVERSOR</a>
+            <a href="javascript:void(0)" onclick="mostrarClima()">CLIMA</a>
+
+        </aside>
+
+        <section>
+
+            <h2>CONTENIDO</h2>
+
+            <div class="figuras">
+
+                <div class="caja">
+                    <div class="horizontal">
+                        <div class="rojo"></div>
+                        <div class="verde"></div>
+                        <div class="naranja"></div>
+                    </div>
+                </div>
+
+                <div class="caja">
+                    <div class="rect1">
+                        <div class="rect2">
+                            <div class="rect3"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="caja">
+                    <div class="vertical">
+                        <div class="azul"></div>
+                        <div class="amarillo"></div>
+                        <div class="morado"></div>
+                    </div>
+                </div>
+
+                <div class="caja">
+                    <div class="circulo1">
+                        <div class="circulo2">
+                            <div class="circulo3"></div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <footer>
+        Desarrollado por: Sebastian Gabriel Verastegui Torrejón, 2026
+    </footer>
+
+</div>
+
+<div id="modalClima" class="modal">
+
+    <div class="modal-contenido">
+
+        <span class="cerrar" onclick="cerrarClima()">×</span>
+
+        <h2>CONSULTA EL CLIMA</h2>
+
+        <input type="text" id="ciudad" placeholder="Nombre de la ciudad">
+        <button onclick="obtenerClima()">Consultar</button>
+
+        <div id="resultado"></div>
+
+    </div>
+
+</div>
+
+<script src="js/weather.js"></script>
+
+</body>
+</html>
